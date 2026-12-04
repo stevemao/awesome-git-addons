@@ -68,7 +68,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 - [git-branchcut](#git-branchcut)
 - [git-exfiltrate](#git-exfiltrate)
 - [git-spend](#git-spend)
-
+- [git-cl](#git-cl)
 
 ## [git-extras](https://github.com/tj/git-extras)
 
@@ -2061,6 +2061,29 @@ $ git spend sum --author stevemao --author antoine@goutenoir.com --since tags/v1
 1 week 3 hours
 ```
 
+
+## [git-cl](https://github.com/BHFock/git-cl)
+
+Group changed files into named changelists before staging, then stage, commit, stash or branch them by changelist.
+
+### add
+
+```
+$ git cl add bugfix src/fix.py tests/test_fix.py
+Added to 'bugfix': src/fix.py tests/test_fix.py
+```
+
+### status
+
+```
+$ git cl status
+bugfix:
+  [ M] src/fix.py
+  [A ] tests/test_fix.py
+docs:
+  [ M] README.md
+  [ M] docs/tutorial.md
+```
 
 ## License
 
