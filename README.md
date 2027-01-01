@@ -2061,6 +2061,15 @@ $ git spend sum --author stevemao --author antoine@goutenoir.com --since tags/v1
 1 week 3 hours
 ```
 
+## [commitreceipt](https://github.com/forrestsweet/commitreceipt)
+
+Turn a local Git commit range into a shareable SVG, Markdown, and JSON receipt with an explicit evidence boundary.
+
+```
+$ npx --yes github:forrestsweet/commitreceipt --all receipt
+commitreceipt: wrote receipt.svg, receipt.json, receipt.md
+```
+
 
 ## License
 
